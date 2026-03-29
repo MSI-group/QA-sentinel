@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.qa-sentinel/
+screenshots/
+reports/
+*.tsbuildinfo
+.env
+.env.local
